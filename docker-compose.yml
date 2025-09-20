@@ -3,7 +3,6 @@ services:
     container_name: jellyfin
     image: ghcr.io/jellyfin/jellyfin:${JELLYFIN_VERSION}
     restart: unless-stopped
-    user: ${UID}:${GID}
     # group_add:
     #   - '107'
     #   - '44'
